@@ -9,9 +9,9 @@
 
 - **官方网站**：[https://linglex.bbroot.com/](https://linglex.bbroot.com/)
 - **备用官网**：[https://linglex.kicp.fun/](https://linglex.kicp.fun/)
+- **CNB 国内高速下载**：[https://cnb.cool/SuperRaine/LingLex/-/releases](https://cnb.cool/SuperRaine/LingLex/-/releases)
 - **夸克网盘**：[最新版本直达](https://linglex.bbroot.com/quark.html) · [网盘总目录（含历史版本）](https://pan.quark.cn/s/d7b19f23ccb5)
 - **GitHub Releases**：[https://github.com/SuperRaine/LingLex/releases/latest](https://github.com/SuperRaine/LingLex/releases/latest)
-- **CNB 国内镜像**：[https://cnb.cool/SuperRaine/LingLex/-/releases](https://cnb.cool/SuperRaine/LingLex/-/releases)
 
 ## 主要特性
 
@@ -20,7 +20,6 @@
 - **真题例句与全链路巩固**：支持考研、四级、六级、高考真题例句整句朗读，自建/收藏「我的例句」、四选一语境填空自测、错题本五档权重管理、拼写默写与可视化学习统计。
 - **跨应用取词与离线段落翻译**：悬浮快查条、鼠标取词、截图识别（本地 OCR）、连按两次复制查词，以及开箱即用的离线段落翻译（Bergamot + Firefox 开源模型，并支持配置个人在线翻译 API）。
 - **可选绑定墨墨账号**：同步云词本、今日学习计划、顽固单词、个人助记与我的例句。
-- **无损承接旧版墨墨搜词数据**：首次启动自动从旧版墨墨搜词资料目录导入学习记录、错题本、本地助记、形近词、例句与设置，无需覆盖或删除旧版软件。
 
 ## 使用说明
 
