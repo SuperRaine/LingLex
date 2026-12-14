@@ -9,7 +9,7 @@
 
 - **官方网站**：[https://linglex.bbroot.com/](https://linglex.bbroot.com/)
 - **备用官网**：[https://linglex.kicp.fun/](https://linglex.kicp.fun/)
-- **夸克网盘**：[https://linglex.bbroot.com/quark.html](https://linglex.bbroot.com/quark.html)
+- **夸克网盘**：[最新版本直达](https://linglex.bbroot.com/quark.html) · [网盘总目录（含历史版本）](https://pan.quark.cn/s/d7b19f23ccb5)
 - **GitHub Releases**：[https://github.com/SuperRaine/LingLex/releases/latest](https://github.com/SuperRaine/LingLex/releases/latest)
 - **CNB 国内镜像**：[https://cnb.cool/SuperRaine/LingLex/-/releases](https://cnb.cool/SuperRaine/LingLex/-/releases)
 
